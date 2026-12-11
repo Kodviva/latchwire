@@ -9,7 +9,7 @@ replace github.com/go-piv/piv-go/v2 => ./third_party/piv-go
 
 require (
 	github.com/go-piv/piv-go/v2 v2.5.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	golang.org/x/crypto v0.58.0
 	golang.org/x/net v0.62.0
 	golang.org/x/sys v0.49.0
